@@ -1,0 +1,12 @@
+# Build files
+build/
+*.dSYM/
+*.o
+*.out
+*.exe
+
+# macOS system files
+.DS_Store
+
+# Local editor settings
+.vscode/
